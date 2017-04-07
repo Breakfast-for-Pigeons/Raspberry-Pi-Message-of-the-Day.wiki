@@ -29,7 +29,7 @@ Instructions for making a cool login script for the Raspberry Pi.
 
 ![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/motd_7.png)
 
-Instead of a graphical boot, you will boot to a command line. After logging in, you will see your cool message of the day.
+Instead of a graphical boot, you will boot to a command line. After logging in, you will see your cool message of the day. NOTE: To get to the GUI, type **startx** on the command line. 
 
 ![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/raspberry_pi_motd.png)
 
