@@ -19,4 +19,12 @@ Instructions for making a cool login script for the Raspberry Pi.
 
 Instead of a graphical boot, you will boot to a command line. After logging in, you will see your message of the day.
 
+![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/raspberry_pi_motd.png)
 
+![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/Raspberry_Pi_2_motd.png)
+
+![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/raspberry_pi_3_motd.png)
+
+![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/raspberry_pi_zero_motd.png)
+
+https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/raspberry_pi_zero_w_motd.png
