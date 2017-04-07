@@ -27,4 +27,4 @@ Instead of a graphical boot, you will boot to a command line. After logging in, 
 
 ![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/raspberry_pi_zero_motd.png)
 
-https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/raspberry_pi_zero_w_motd.png
+![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/raspberry_pi_zero_w_motd.png)
