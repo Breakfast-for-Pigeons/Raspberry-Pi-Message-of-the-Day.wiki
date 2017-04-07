@@ -9,17 +9,17 @@ Instructions for making a cool login script for the Raspberry Pi.
 
 ![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/motd_2.png)
 
-3. In a terminal window, type **sudo nano /usr/local/bin/(script)**. For example, if you are using the raspberry_pi_3_motd.sh script, type **sudo nano /usr/local/bin/raspberry_pi_3_motd.sh**.
+3. In a terminal window, type **sudo nano /usr/local/bin/(script)**. For example, if you are using the raspberry_pi_3_motd.sh script, type **sudo nano /usr/local/bin/raspberry_pi_3_motd.sh**. NOTE: In my example below, I just named the file motd.sh
 
 ![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/motd_3.png)
 
 4. Enter your script.  Save the script and exit. (Just copy and paste the contents of one of the scripts above.)
 
-5. Make the script executable. To do this, type **sudo chmod +x /usr/local/bin/(script)**. For example, if you are using the raspberry_pi_3_motd.sh script, type **sudo chmod +x /usr/local/bin/raspberry_pi_3_motd.sh**.
+5. Make the script executable. To do this, type **sudo chmod +x /usr/local/bin/(script)**. For example, if you are using the raspberry_pi_3_motd.sh script, type **sudo chmod +x /usr/local/bin/raspberry_pi_3_motd.sh**. NOTE: In my example below, I just named the file motd.sh
 
 ![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/motd_5.png)
 
-6. Add the script to your profile. In a terminal window, type **sudo /etc/profile** and then after the last line, add /usr/local/bin/(script). For example, if you are using the raspberry_pi_3_motd.sh script, type **/usr/local/bin/raspberry_pi_3_motd.sh**.
+6. Add the script to your profile. In a terminal window, type **sudo /etc/profile** and then after the last line, add /usr/local/bin/(script). For example, if you are using the raspberry_pi_3_motd.sh script, type **/usr/local/bin/raspberry_pi_3_motd.sh**. NOTE: In my example below, I just named the file motd.sh
 
 ![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/motd_6a.png)
 
@@ -29,7 +29,7 @@ Instructions for making a cool login script for the Raspberry Pi.
 
 ![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/motd_7.png)
 
-Instead of a graphical boot, you will boot to a command line. After logging in, you will see your message of the day.
+Instead of a graphical boot, you will boot to a command line. After logging in, you will see your cool message of the day.
 
 ![](https://github.com/ShineTop/Raspberry-Pi-Message-of-the-Day/blob/master/images/raspberry_pi_motd.png)
 
